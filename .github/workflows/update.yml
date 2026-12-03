@@ -1,0 +1,21 @@
+# points the manifest at the latest canopy release.
+name: Update
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./update.sh
+      - name: Commit a new version
+        run: |
+          git diff --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -am "git-canopy $(jq -r .version bucket/git-canopy.json)"
+          git push
