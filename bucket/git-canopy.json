@@ -1,5 +1,5 @@
 {
-    "version": "0.9.9",
+    "version": "0.9.10",
     "description": "Git history, branches and changes in your browser",
     "homepage": "https://nanjarapalli.github.io/gitcanopy/",
     "license": "Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nanjarapalli/gitcanopy/releases/download/v0.9.9/git-canopy-windows-amd64.exe#/git-canopy.exe",
-            "hash": "0326dc1db199342e66c0e8e852f475c9314c4001ec40fa1dfb97084c4cbeed66"
+            "url": "https://github.com/nanjarapalli/gitcanopy/releases/download/v0.9.10/git-canopy-windows-amd64.exe#/git-canopy.exe",
+            "hash": "18ebe0e7df513f7e12d0f2d1bfb5811a5bf71036c3a965f002931190e6ffed25"
         },
         "arm64": {
-            "url": "https://github.com/nanjarapalli/gitcanopy/releases/download/v0.9.9/git-canopy-windows-arm64.exe#/git-canopy.exe",
-            "hash": "2164a762c19bb6d3a98e4e4e74e3fc7d6b58fce814e5c6c3fdaf4e648bf5d443"
+            "url": "https://github.com/nanjarapalli/gitcanopy/releases/download/v0.9.10/git-canopy-windows-arm64.exe#/git-canopy.exe",
+            "hash": "f0c86646371ca1489dd1223b534be5a1799b00e7b3057e057a45d3724b894bdf"
         }
     },
     "bin": "git-canopy.exe",
